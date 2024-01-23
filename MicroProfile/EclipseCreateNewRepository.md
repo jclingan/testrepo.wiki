@@ -18,4 +18,4 @@
 More details in the [Eclipse
 guide](https://www.eclipse.org/projects/handbook/#resources-github).
 
-[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MP](Category:MP "wikilink")

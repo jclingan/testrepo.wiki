@@ -108,11 +108,11 @@ MicroProfile is a sub-project of the Technology Project.
 ## Process guidelines
 
 -   [Guidelines for
-    contributing](ContributingGuidelines "wikilink")
+    contributing](MicroProfile/ContributingGuidelines "wikilink")
     -   [MicroProfile Feature
         Initiation](MicroProfile/FeatureInit "wikilink")
 -   [How to create a new
-    repository](EclipseCreateNewRepository "wikilink")
+    repository](MicroProfile/EclipseCreateNewRepository "wikilink")
 -   [Draft Spec Versioning
     Guidelines](MicroProfile/SpecVersioning "wikilink")
 -   [Planning a release](MicroProfile/PlanningARelease "wikilink")
@@ -157,4 +157,4 @@ MicroProfile is a sub-project of the Technology Project.
 </tr>
 </table>
 
-[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MP](Category:MP "wikilink")

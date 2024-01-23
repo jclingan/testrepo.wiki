@@ -108,7 +108,7 @@ MicroProfile is a sub-project of the Technology Project.
 ## Process guidelines
 
 -   [Guidelines for
-    contributing](ContributingGuidelines "wikilink")
+    contributing](ContributingGuidelines)
     -   [MicroProfile Feature
         Initiation](MicroProfile/FeatureInit "wikilink")
 -   [How to create a new

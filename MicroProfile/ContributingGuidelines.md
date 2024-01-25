@@ -4,7 +4,7 @@
 
 -   Propose ideas or give feedback in the [MicroProfile Google Group
     (Forum)](https://groups.google.com/forum/#!forum/microprofile)
--   [Submit a proposal](MicroProfile/FeatureInit "wikilink") for a new
+-   [Submit a proposal](FeatureInit "wikilink") for a new
     specification or improvement
 -   Create a pull request (before a PR can be accepted, its contributor
     must undergo Eclipse processes, mainly sign the [Eclipse Foundation

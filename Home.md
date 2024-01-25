@@ -125,7 +125,7 @@ MicroProfile is a sub-project of the Technology Project.
     -   [3rd Party Dependency
         Process](3rdPartyDependencyProcess "wikilink")
 -   [Architecture Group](ArchitectureGroup "wikilink")
--   [ 11 Runtime Compatibility](11Runtime "wikilink")
+-   [JDK 11 Runtime Compatibility](JDK11Runtime "wikilink")
 -   [Voting Process](VotingProcess "wikilink")
 -   [Jakarta EE 9
     Alignment](Jakarta_EE_9_Alignment "wikilink")

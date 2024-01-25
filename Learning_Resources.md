@@ -16,6 +16,6 @@ Ivan](https://github.com/bgjug/microprofile-hol-1x/)
 guides](https://www.youtube.com/playlist?list=PLFMhxiCgmMR8-3xnjEw4sbI_Xq-HVPii9)
 
 [MP Starter Additional
-Resources](MicroProfile/Learning_Resources/MP_Starter_Additional_Resources "wikilink")
+Resources](Learning_Resources/MP_Starter_Additional_Resources "wikilink")
 
 [Category:MicroProfile](Category:MicroProfile "wikilink")

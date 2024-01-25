@@ -1,6 +1,6 @@
 ## Extending MP Starter with other Technologies
 
-### [MP Starter with JPA](MicroProfile/Learning_Resources/MP_Starter_Additional_Resources/MP_Starter_with_JPA "wikilink")
+### [MP Starter with JPA](Learning_Resources/MP_Starter_Additional_Resources/MP_Starter_with_JPA "wikilink")
 
 This section will list how to expand MP Start to plug in relational
 database such as MySQL, PostgreSQL, etc.

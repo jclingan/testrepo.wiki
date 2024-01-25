@@ -11,15 +11,15 @@ MicroProfile is a sub-project of the Technology Project.
 
 ## Documentation
 
--   [Learning resources](MicroProfile/Learning_Resources "wikilink")
+-   [Learning resources](Learning_Resources "wikilink")
 -   [FAQ](http://microprofile.io/faq)
 -   [How-to guides for MicroProfile
-    users](MicroProfile/UserHowTos "wikilink")
--   [Tools](MicroProfile/Tools "wikilink")
+    users](UserHowTos "wikilink")
+-   [Tools](Tools "wikilink")
     -   [Continuous Integration
-        (Jenkins)](MicroProfile/Continuous_Integration "wikilink")
--   [Articles](MicroProfile/Articles "wikilink")
--   [Conference Presentations](MicroProfile/Presentations "wikilink")
+        (Jenkins)](Continuous_Integration "wikilink")
+-   [Articles](Articles "wikilink")
+-   [Conference Presentations](Presentations "wikilink")
 
 </td>
 <td valign="top">
@@ -29,10 +29,10 @@ MicroProfile is a sub-project of the Technology Project.
 -   [Eclipse MicroProfile home
     page](http://www.eclipse.org/microprofile)
 -   [microprofile.io home page](http://microprofile.io)\]
--   [Source code](MicroProfile/sourcecode "wikilink")
+-   [Source code](sourcecode "wikilink")
 -   [Jenkins (CI)](https://ci.eclipse.org/microprofile/)
--   [Roadmap](MicroProfile/Development/DesignDocs "wikilink")
--   [Maven Repository](MicroProfile/Maven "wikilink")
+-   [Roadmap](Development/DesignDocs "wikilink")
+-   [Maven Repository](Maven "wikilink")
 -   [Eclipse Practices on Git
     Usage](https://wiki.eclipse.org/Development_Resources/Contributing_via_Git)
 -   [Marketing](Marketing "wikilink")
@@ -42,35 +42,35 @@ MicroProfile is a sub-project of the Technology Project.
 
 ## Specification working groups
 
--   [Config](MicroProfile/Config "wikilink")
--   [Fault Tolerance](MicroProfile/FaultTolerance "wikilink")
--   [JWTAuth](MicroProfile/JWT_Auth "wikilink")
--   [Health](MicroProfile/Health "wikilink")
--   [Metrics](MicroProfile/Metrics "wikilink")
--   [OpenAPI](MicroProfile/OpenAPI "wikilink")
--   [REST Client](MicroProfile/RESTClient "wikilink")
--   [Reactive](MicroProfile/Reactive "wikilink")
+-   [Config](Config "wikilink")
+-   [Fault Tolerance](FaultTolerance "wikilink")
+-   [JWTAuth](JWT_Auth "wikilink")
+-   [Health](Health "wikilink")
+-   [Metrics](Metrics "wikilink")
+-   [OpenAPI](OpenAPI "wikilink")
+-   [REST Client](RESTClient "wikilink")
+-   [Reactive](Reactive "wikilink")
 
 </td>
 <td valign="top">
 
 ## Other working groups
 
--   [Starter page](MicroProfile/StarterPage "wikilink")
+-   [Starter page](StarterPage "wikilink")
     (start.microprofile.io)
--   [Landing page](MicroProfile/LandingPage "wikilink")
+-   [Landing page](LandingPage "wikilink")
     (microprofile.io)
--   [Blog](MicroProfile/Blog "wikilink") (microprofile.io/blog)
+-   [Blog](Blog "wikilink") (microprofile.io/blog)
 
 ## Implementations
 
 -   [Implementation Certification
     Process](Implementation_Certification_Process "wikilink")
--   [Implementation status](MicroProfile/Implementation "wikilink")
+-   [Implementation status](Implementation "wikilink")
 
 ## Adoptions
 
--   [Client list](MicroProfile/Adoptions "wikilink")
+-   [Client list](Adoptions "wikilink")
 
 </td>
 </tr>
@@ -84,10 +84,10 @@ MicroProfile is a sub-project of the Technology Project.
 -   [MicroProfile Developers Mailing
     List](https://dev.eclipse.org/mailman/listinfo/microprofile-dev)
 -   [MicroProfile Live
-    Hangouts](MicroProfile/MicroProfileLiveHangouts "wikilink")
+    Hangouts](MicroProfileLiveHangouts "wikilink")
     -   Regular hangouts for individual groups are listed in the Google
         Calendar (see below)
--   [Gitter.im chat rooms](MicroProfile/Giiter "wikilink") for each
+-   [Gitter.im chat rooms](Giiter "wikilink") for each
     Github repository
 
 #### Google Calendar
@@ -108,27 +108,27 @@ MicroProfile is a sub-project of the Technology Project.
 ## Process guidelines
 
 -   [Guidelines for
-    contributing](MicroProfile/ContributingGuidelines "wikilink")
+    contributing](ContributingGuidelines "wikilink")
     -   [MicroProfile Feature
-        Initiation](MicroProfile/FeatureInit "wikilink")
+        Initiation](FeatureInit "wikilink")
 -   [How to create a new
-    repository](MicroProfile/EclipseCreateNewRepository "wikilink")
+    repository](EclipseCreateNewRepository "wikilink")
 -   [Draft Spec Versioning
-    Guidelines](MicroProfile/SpecVersioning "wikilink")
--   [Planning a release](MicroProfile/PlanningARelease "wikilink")
--   [Release Notes guide](MicroProfile/ReleaseNotes "wikilink")
+    Guidelines](SpecVersioning "wikilink")
+-   [Planning a release](PlanningARelease "wikilink")
+-   [Release Notes guide](ReleaseNotes "wikilink")
 -   [How to handle incompatible
-    changes](MicroProfile/IncompatibleChanges "wikilink")
--   [How to release a feature](MicroProfile/SpecRelease "wikilink")
+    changes](IncompatibleChanges "wikilink")
+-   [How to release a feature](SpecRelease "wikilink")
 -   [Specification Delivery
-    Checklist](MicroProfile/SpecChecklist "wikilink")
+    Checklist](SpecChecklist "wikilink")
     -   [3rd Party Dependency
-        Process](MicroProfile/3rdPartyDependencyProcess "wikilink")
--   [Architecture Group](MicroProfile/ArchitectureGroup "wikilink")
--   [JDK 11 Runtime Compatibility](MicroProfile/JDK11Runtime "wikilink")
--   [Voting Process](MicroProfile/VotingProcess "wikilink")
+        Process](3rdPartyDependencyProcess "wikilink")
+-   [Architecture Group](ArchitectureGroup "wikilink")
+-   [ 11 Runtime Compatibility](11Runtime "wikilink")
+-   [Voting Process](VotingProcess "wikilink")
 -   [Jakarta EE 9
-    Alignment](MicroProfile/Jakarta_EE_9_Alignment "wikilink")
+    Alignment](Jakarta_EE_9_Alignment "wikilink")
 
 </td>
 <td valign="top">

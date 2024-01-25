@@ -15,7 +15,7 @@ MicroProfile is a sub-project of the Technology Project.
 -   [FAQ](http://microprofile.io/faq)
 -   [How-to guides for MicroProfile
     users](MicroProfile/UserHowTos "wikilink")
--   [Test Update](Test/Test]
+-   [Test Update](Test/Test)
 -   [Tools](MicroProfile/Tools "wikilink")
     -   [Continuous Integration
         (Jenkins)](MicroProfile/Continuous_Integration "wikilink")

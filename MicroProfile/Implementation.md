@@ -1,4 +1,4 @@
-## [Runtimes including MicroProfile releases](https://projects.eclipse.org/projects/technology.microprofile/governance) TEST
+## [Runtimes including MicroProfile releases](https://projects.eclipse.org/projects/technology.microprofile/governance)
 
 '''This wiki only covers the releases up to MicroProfile 4.0. Please add
 your runtime towards the end of the list. The order records the sequence

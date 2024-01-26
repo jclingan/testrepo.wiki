@@ -127,4 +127,4 @@ follow the convention used in **javax.inject** and
 The discussion about this convention is [on the mailing list
 here](https://groups.google.com/forum/#!topic/microprofile/3Pdk1gRlVnQ).
 
-[Category:MP](Category:MP "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")

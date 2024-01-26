@@ -81,5 +81,3 @@ maintain its cadence.
 Make sure MicroProfile Marketing team is aware of the release date and
 contents early on in the process. This is typically communicated during
 the MicroProfile Live Hangouts. </s>
-
-[Category:MicroProfile](Category:MicroProfile "wikilink")

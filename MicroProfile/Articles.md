@@ -1,9 +1,8 @@
 ## 2017
 
-JaxEnter.com (Jan 7, 2017):
-\[<https://jaxenter.com/microprofile-reactive-enterprise-java-platform-video-131164.html%5DMicroProfile.io>:
-A quest for a lightweight and reactive Enterprise Java Platform -
-JAXenter</a>
+JaxEnter.com (Jan 7, 2017): [MicroProfile.io: A quest for a lightweight
+and reactive Enterprise Java Platform -
+JAXenter](https://jaxenter.com/microprofile-reactive-enterprise-java-platform-video-131164.html)
 
 Adam-Bien.com (Jan 17,
 2017):\[<http://adambien.blog/roller/abien/entry/importance_of_java_ee_jcp%5DImportance>

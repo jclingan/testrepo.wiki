@@ -2,12 +2,9 @@ Config Hangout Meeting agenda and conclusion
 
 ## Release
 
-[`Maven`` ``Central`` ``Artifacts`](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.eclipse.microprofile.config%22)` `
+` Maven Central Artifacts (Link TBD)`
 
-[`Config`` ``1.0`` ``Specification`](https://github.com/eclipse/microprofile-config/releases/download/1.0/microprofile-config-spec-1.0.pdf)
-
-More information in the [release notes for Configuration
-1.0](https://github.com/eclipse/microprofile-config/releases/tag/1.0).
+[`Config`` ``release`` ``and`` ``specification`](https://github.com/eclipse/microprofile-config/releases/)
 
 ## Hangout Link
 

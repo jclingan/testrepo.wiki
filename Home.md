@@ -28,10 +28,10 @@ MicroProfile is a sub-project of the Technology Project.
 
 -   [Eclipse MicroProfile home
     page](http://www.eclipse.org/microprofile)
--   [microprofile.io home page](http://microprofile.io)\]
+-   [microprofile.io home page](http://microprofile.io)
 -   [Source code](sourcecode "wikilink")
 -   [Jenkins (CI)](https://ci.eclipse.org/microprofile/)
--   [Roadmap](Development/DesignDocs "wikilink")
+-   Roadmap (TBD)
 -   [Maven Repository](Maven "wikilink")
 -   [Eclipse Practices on Git
     Usage](https://wiki.eclipse.org/Development_Resources/Contributing_via_Git)
@@ -60,7 +60,6 @@ MicroProfile is a sub-project of the Technology Project.
     (start.microprofile.io)
 -   [Landing page](LandingPage "wikilink")
     (microprofile.io)
--   [Blog](Blog "wikilink") (microprofile.io/blog)
 
 ## Implementations
 
@@ -115,7 +114,7 @@ MicroProfile is a sub-project of the Technology Project.
     repository](EclipseCreateNewRepository "wikilink")
 -   [Draft Spec Versioning
     Guidelines](SpecVersioning "wikilink")
--   [Planning a release](PlanningARelease "wikilink")
+-   [Planning a release](SpecRelease/Release "wikilink")
 -   [Release Notes guide](ReleaseNotes "wikilink")
 -   [How to handle incompatible
     changes](IncompatibleChanges "wikilink")
@@ -127,8 +126,6 @@ MicroProfile is a sub-project of the Technology Project.
 -   [Architecture Group](ArchitectureGroup "wikilink")
 -   [JDK 11 Runtime Compatibility](JDK11Runtime "wikilink")
 -   [Voting Process](VotingProcess "wikilink")
--   [Jakarta EE 9
-    Alignment](Jakarta_EE_9_Alignment "wikilink")
 
 </td>
 <td valign="top">
@@ -157,4 +154,11 @@ MicroProfile is a sub-project of the Technology Project.
 </tr>
 </table>
 
+[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")
+[Category:MicroProfile](Category:MicroProfile "wikilink")
 [Category:MicroProfile](Category:MicroProfile "wikilink")

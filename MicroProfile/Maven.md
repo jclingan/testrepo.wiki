@@ -29,9 +29,10 @@ Sonatype. Inheriting from the microprofile-parent will set this up for
 you, as long as you don't declare a repository section. Otherwise, the
 repository looks like:
 
-`   `<distributionManagement>
-`       `<repository>
-`           `<id>`ossrh`</id>
+```
+    <distributionManagement>
+    <repository>
+        <id>ossrh</id>
 `           `<name>`Sonatype OSSRH - Release Staging Area`</name>
 `           `<url>[`https://oss.sonatype.org/service/local/staging/deploy/maven2/`](https://oss.sonatype.org/service/local/staging/deploy/maven2/)</url>
 `       `</repository>

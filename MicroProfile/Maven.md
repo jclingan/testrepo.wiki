@@ -29,12 +29,11 @@ Sonatype. Inheriting from the microprofile-parent will set this up for
 you, as long as you don't declare a repository section. Otherwise, the
 repository looks like:
 
-```
-<distributionManagement>
-         <repository>
-             <id>ossrh</id>
-             <name>`Sonatype OSSRH - Release Staging Area`</name>
-             <url>[https://oss.sonatype.org/service/local/staging/deploy/maven2/](https://oss.sonatype.org/service/local/staging/deploy/maven2/)</url>
+`   `<distributionManagement>
+`       `<repository>
+`           `<id>`ossrh`</id>
+`           `<name>`Sonatype OSSRH - Release Staging Area`</name>
+`           `<url>[`https://oss.sonatype.org/service/local/staging/deploy/maven2/`](https://oss.sonatype.org/service/local/staging/deploy/maven2/)</url>
 `       `</repository>
 `       `<snapshotRepository>
 `           `<id>`ossrh`</id>
@@ -42,8 +41,7 @@ repository looks like:
 `           `<url>[`https://oss.sonatype.org/content/repositories/snapshots/`](https://oss.sonatype.org/content/repositories/snapshots/)</url>
 `           `<uniqueVersion>`true`</uniqueVersion>
 `       `</snapshotRepository>
-</distributionManagement>
-```
+`   `</distributionManagement>
 
 The Jenkins server is setup to be able to push to this repository. A
 committer would still need to login to Sonatype OSS to release the

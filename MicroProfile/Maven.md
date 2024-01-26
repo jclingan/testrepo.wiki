@@ -12,10 +12,15 @@ committer is eligible to have access to the Sonatype Nexus with
 permission for the org.eclipse.microprofile artifact group prefix. If
 you are a committer and don't have access, do the following steps:
 
-1.  `  Register yourself in the `[`public`` ``Sonatype`` ``Jira`](https://issues.sonatype.org)` to get an account for both Sonatype Jira and Nexus`
-    `  `
-2.  `  Create an issue to request access to the org.eclipse.microprofile artifact group prefix and mention that you're a committer to the MicroProfile project. As a reference, here's the `[`original`` ``Jira`` ``for`` ``the`` ``group`` ``prefix`](https://issues.sonatype.org/browse/OSSRH-32787)`. Link your new Jira issue to the original for reference.`
-    `  `
+1\. Register yourself in the [public Sonatype
+Jira](https://issues.sonatype.org) to get an account for both Sonatype
+Jira and Nexus
+
+2\. Create an issue to request access to the org.eclipse.microprofile
+artifact group prefix and mention that you're a committer to the
+MicroProfile project. As a reference, here's the [original Jira for the
+group prefix](https://issues.sonatype.org/browse/OSSRH-32787). Link your
+new Jira issue to the original for reference.
 
 ## Sonatype OSS releases repository
 

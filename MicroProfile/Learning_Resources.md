@@ -18,4 +18,6 @@ guides](https://www.youtube.com/playlist?list=PLFMhxiCgmMR8-3xnjEw4sbI_Xq-HVPii9
 [MP Starter Additional
 Resources](Learning_Resources/MP_Starter_Additional_Resources "wikilink")
 
+[Test Wiki Permissions](Learning_Resources/TestPermissions)
+
 [Category:MicroProfile](Category:MicroProfile "wikilink")
